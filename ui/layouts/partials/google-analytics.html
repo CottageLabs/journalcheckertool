@@ -1,9 +1,64 @@
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id={{.Site.GoogleAnalytics}}"></script>
+<!-- Matomo (loaded only after cookie consent) -->
+<style>
+    #analytics-consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10000; padding: 1em; background: #2B2B2B; color: #FFF; display: flex; gap: 1em; align-items: center; justify-content: center; flex-wrap: wrap; }
+    #analytics-consent span { line-height: 1.2; }
+    #analytics-consent button { cursor: pointer; margin: 0; padding: 0.5em 1.5em; font: inherit; font-size: smaller; font-weight: 700; letter-spacing: 0.035em; text-transform: uppercase; line-height: 1.2; border: 2px solid transparent; border-radius: 999px; transition: all 0.2s ease; }
+    #analytics-consent button[data-consent="accept"] { background: #FFF; color: #2B2B2B; border-color: #FFF; }
+    #analytics-consent button[data-consent="reject"] { background: #F47115; color: #FFF; border-color: #F47115; }
+    #analytics-consent button:hover, #analytics-consent button:focus { background: transparent; color: #FFF; }
+</style>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+(function() {
+    var COOKIE = "analytics_consent";
 
-  gtag('config', '{{.Site.GoogleAnalytics}}');
+    function getConsent() {
+        var m = document.cookie.match(new RegExp("(?:^|; )" + COOKIE + "=([^;]*)"));
+        return m ? m[1] : null;
+    }
+
+    function setConsent(value) {
+        document.cookie = COOKIE + "=" + value + "; max-age=" + (60 * 60 * 24 * 365) + "; path=/; SameSite=Lax";
+    }
+
+    function loadMatomo() {
+        var _paq = window._paq = window._paq || [];
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+        var u = "https://analytics.operas-eu.org/";
+        _paq.push(['setTrackerUrl', u + 'matomo.php']);
+        _paq.push(['setSiteId', '18']);
+        var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+        g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
+    }
+
+    function showBanner() {
+        var b = document.createElement("div");
+        b.id = "analytics-consent";
+        b.setAttribute("role", "region");
+        b.setAttribute("aria-label", "Cookie consent");
+        b.innerHTML = '<span>We would like to collect usage information using cookies.</span>' +
+            '<button type="button" data-consent="accept">Accept</button>' +
+            '<button type="button" data-consent="reject">Reject</button>';
+        b.addEventListener("click", function(e) {
+            var choice = e.target.getAttribute && e.target.getAttribute("data-consent");
+            if (!choice) { return; }
+            setConsent(choice === "accept" ? "accepted" : "rejected");
+            b.parentNode.removeChild(b);
+            if (choice === "accept") { loadMatomo(); }
+        });
+        document.body.appendChild(b);
+    }
+
+    var consent = getConsent();
+    if (consent === "accepted") {
+        loadMatomo();
+    } else if (consent === null) {
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", showBanner);
+        } else {
+            showBanner();
+        }
+    }
+})();
 </script>
+<!-- End Matomo Code -->

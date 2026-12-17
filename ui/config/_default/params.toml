@@ -9,9 +9,7 @@
 [footer]
     address = '''
     cOAlition S Office<br/>
-    European Science Foundation<br/>
-    1, quai Lezay – Marnésia<br/>
-    67080 Strasbourg – France
+    Provided by <a href="https://operas-eu.org/">OPERAS</a>
     '''
     licenseText = "Content on this site is licensed under a"
     licenseUrl = "https://creativecommons.org/licenses/by/4.0/"

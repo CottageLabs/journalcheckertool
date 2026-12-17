@@ -1,10 +1,5 @@
 [[main]]
-    name = "Transformative&nbsp;Journals"
-    url = "/transformative-journals"
-    weight = 1
-[[main]]
     name = "Transformative&nbsp;Agreements&nbsp;Public&nbsp;Data"
-    pre = " • "
     url = "/transformative-agreements"
     weight = 2
 [[main]]
@@ -17,11 +12,6 @@
     pre = " • "
     url = "/exception-lists"
     weight = 4
-[[main]]
-    name = "Journals&nbsp;participating&nbsp;in&nbsp;JCS"
-    pre = " • "
-    url = "/jcs"
-    weight = 5
 [[main]]
     name = "API&nbsp;Documentation"
     pre = " • "

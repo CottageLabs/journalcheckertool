@@ -7,7 +7,7 @@ description: "Privacy notice and Disclaimer & Copyright Notice for the Journal C
 # Notices
 ## <a name="privacy_notice"></a>Privacy Notice
 
-The Journal Checker Tool is provided by Cottage Labs LLP on behalf of cOAlition S.
+The Journal Checker Tool is provided by [Cottage Labs LLP](https://cottagelabs.com) on behalf of cOAlition S.
 
 cOAlition S consists of a group of research funding organisations who have the common aim to ensure open access to scientific publications on research funded by public grants as of 2021. The activities of cOAlition S are co-ordinated by the European Science Foundation (ESF), a Strasbourg-based non-for profit association.
 
@@ -82,13 +82,6 @@ If you have any questions about the use of your personal data by cOAlition S, or
 
 By e-mail: [info@coalition-s.org](mailto:info@coalition-s.org)
 
-By post: cOAlition S  
-European Science Foundation  
-1 quai Lezay-Marnésia  
-67080 Strasbourg Cedex – France
-
-By phone: Tel : +33 (0)3 88 76 71 00, Fax : +33 (0)3 88 37 05 32
-
 **What information does cOAlition S collect?**
 
 cOAlition S collects personal information about you when you visit its website through server logs. This includes your IP address, the pages that you visit, and the files that you download. Where possible, this information is anonymised or pseudonymised.
@@ -97,7 +90,7 @@ The processing is necessary for the performance of tasks carried out by ESF in t
 
 We use Cloudflare to help us protect this site. Cloudflare may place a cookie in your browser to provide its services. You can read more about this here - [Cloudflare Privacy & Security Policy](https://www.cloudflare.com/en-gb/privacypolicy/)
 
-We use Google analytics to carry out statistical analysis of page use and page interactions to evaluate and develop our Website. Google Analytics will place a cookie in your browser and IP-address anonymization is always enabled. For more information on how Google uses the data collected via this service, click [here](http://www.google.com/policies/privacy/partners/). To opt out of being tracked via Google Analytics, you can also use Google's [opt-out browser add-on](https://tools.google.com/dlpage/gaoptout).
+We use Matomo to carry out statistical analysis of page use and page interactions to evaluate and develop our Website. Matomo will place a cookie in your browser and IP-address anonymization is always enabled. For more information on how Google uses the data collected via this service, click [here](http://www.google.com/policies/privacy/partners/). To opt out of being tracked by Matomo select "Reject" when asked about tracking cookies; if you have already clicked "Accept", you can delete your browser cookies for this site, and you will be asked again next time for your permission.
 
 Should you choose to submit feedback, we will collect your name and email address to enable us to respond to your query. Additionally, to support us in responding to your query we collect the following information:
 

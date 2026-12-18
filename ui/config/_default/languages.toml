@@ -17,9 +17,7 @@
         [fr.params.footer]
             address = '''
             cOAlition S Office<br/>
-            European Science Foundation<br/>
-            1, quai Lezay – Marnésia<br/>
-            67080 Strasbourg – France
+            Provided by <a href="https://operas-eu.org/">OPERAS</a>
             '''
             licenseText = "Le contenu sur ce site est régi par une licence"
             licenseUrl = "https://creativecommons.org/licenses/by/4.0/"
@@ -30,12 +28,7 @@
             shareButton = "Partager le résultat"
     [fr.menu]
         [[fr.menu.main]]
-            name = "Revues&nbsp;en&nbsp;transformation"
-            url = "/transformative-journals"
-            weight = 1
-        [[fr.menu.main]]
             name = "Ententes&nbsp;de&nbsp;transformation"
-            pre = " • "
             url = "/transformative-agreements"
             weight = 2
         [[fr.menu.main]]
@@ -48,11 +41,6 @@
             pre = " • "
             url = "/exception-lists"
             weight = 4
-        [[fr.menu.main]]
-            name = "Revues&nbsp;participant&nbsp;au&nbsp;JCS"
-            pre = " • "
-            url = "/jcs"
-            weight = 5
         [[fr.menu.main]]
             name = "Documentation&nbsp;API"
             pre = " • "
